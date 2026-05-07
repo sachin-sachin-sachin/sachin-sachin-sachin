@@ -81,7 +81,7 @@ I am a highly technical **Java and springBoot RestAPI Developer** specializing i
 
 ### 📫 Let's Connect
 <p align="left">
-<a href="www.linkedin.com/in/sachin-kumar-46533133a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="www.linkedin.com/in/sachin-kumar-kaundal-46533133a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="jk7876632518@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
